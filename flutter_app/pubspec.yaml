@@ -1,0 +1,99 @@
+name: event_hub
+description: "A complete event management Flutter app with real-time features, ticketing, and organizer dashboard."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.4.0
+  riverpod_annotation: ^2.3.0
+
+  # Navigation & Routing
+  go_router: ^10.0.0
+
+  # Firebase
+  firebase_core: ^2.24.0
+  firebase_auth: ^4.15.0
+  cloud_firestore: ^4.14.0
+  firebase_storage: ^11.5.0
+  firebase_messaging: ^14.6.0
+
+  # UI & Design
+  google_fonts: ^6.0.0
+  flutter_svg: ^2.0.7
+  lottie: ^2.4.0
+  shimmer: ^3.0.0
+  glassmorphism: ^3.0.0
+  flutter_animate: ^4.1.1
+  gap: ^3.0.1
+
+  # State Persistence
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Location & Maps
+  google_maps_flutter: ^2.5.3
+  geolocator: ^9.0.2
+
+  # QR Code & Media
+  qr_flutter: ^4.1.0
+  pdf: ^3.10.7
+  image_picker: ^1.0.8
+  camera: ^0.10.5+2
+
+  # Real-time Communication
+  agora_rtc_engine: ^6.2.5
+
+  # Payments
+  stripe_flutter: ^0.2.2
+
+  # HTTP & APIs
+  dio: ^5.3.1
+
+  # Utilities
+  connectivity_plus: ^5.0.2
+  share_plus: ^7.2.0
+  url_launcher: ^6.2.0
+  intl: ^0.19.0
+  flutter_dotenv: ^5.1.0
+  uuid: ^4.0.0
+  path_provider: ^2.1.1
+
+  # Local Authentication
+  local_auth: ^2.1.0
+  flutter_secure_storage: ^9.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  riverpod_generator: ^2.3.0
+  build_runner: ^2.4.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/images/categories/
+    - assets/animations/
+    - .env
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Poppins-Light.ttf
+          weight: 300
