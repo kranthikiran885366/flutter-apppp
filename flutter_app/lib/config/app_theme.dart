@@ -18,6 +18,13 @@ class AppTheme {
   static const Color dividerColor = Color(0xFF2D3458);
   static const Color borderColor = Color(0xFF3D4666);
 
+  // Quick Reference Constants for Screens
+  static const Color neonPurple = primaryNeonPurple;
+  static const Color neonBlue = primaryNeonBlue;
+  static const Color accentCyan = secondaryBlue;
+  static const Color darkBg = darkBackground;
+  static const Color darkSurface = cardBackground;
+
   // Gradients
   static const LinearGradient primaryGradient = LinearGradient(
     begin: Alignment.topLeft,
