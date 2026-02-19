@@ -5,7 +5,12 @@ import 'package:event_hub/features/common/widgets/glassmorphic_card.dart';
 import 'package:event_hub/features/booking/screens/confirmation_screen.dart';
 
 class PaymentScreen extends StatefulWidget {
-  const PaymentScreen({Key? key}) : super(key: key);
+  final String eventId;
+  
+  const PaymentScreen({
+    Key? key,
+    required this.eventId,
+  }) : super(key: key);
 
   @override
   State<PaymentScreen> createState() => _PaymentScreenState();

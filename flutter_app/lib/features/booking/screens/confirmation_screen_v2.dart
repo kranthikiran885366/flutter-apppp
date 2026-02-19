@@ -3,7 +3,12 @@ import 'package:flutter_animate/flutter_animate.dart';
 import 'package:go_router/go_router.dart';
 
 class ConfirmationScreenV2 extends StatefulWidget {
-  const ConfirmationScreenV2({Key? key}) : super(key: key);
+  final String bookingId;
+  
+  const ConfirmationScreenV2({
+    Key? key,
+    required this.bookingId,
+  }) : super(key: key);
 
   @override
   State<ConfirmationScreenV2> createState() => _ConfirmationScreenV2State();

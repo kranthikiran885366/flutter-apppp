@@ -3,7 +3,12 @@ import 'package:flutter_animate/flutter_animate.dart';
 import 'package:go_router/go_router.dart';
 
 class EventDetailScreenV2 extends StatefulWidget {
-  const EventDetailScreenV2({Key? key}) : super(key: key);
+  final String eventId;
+  
+  const EventDetailScreenV2({
+    Key? key,
+    required this.eventId,
+  }) : super(key: key);
 
   @override
   State<EventDetailScreenV2> createState() => _EventDetailScreenV2State();

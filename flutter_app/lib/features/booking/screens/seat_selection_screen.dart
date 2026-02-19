@@ -5,7 +5,12 @@ import 'package:event_hub/features/common/widgets/glassmorphic_card.dart';
 import 'package:event_hub/features/booking/screens/ticket_summary_screen.dart';
 
 class SeatSelectionScreen extends StatefulWidget {
-  const SeatSelectionScreen({Key? key}) : super(key: key);
+  final String eventId;
+  
+  const SeatSelectionScreen({
+    Key? key,
+    required this.eventId,
+  }) : super(key: key);
 
   @override
   State<SeatSelectionScreen> createState() => _SeatSelectionScreenState();

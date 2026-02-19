@@ -5,11 +5,13 @@ import 'package:event_hub/features/common/widgets/glassmorphic_card.dart';
 import 'package:event_hub/features/booking/screens/payment_screen.dart';
 
 class TicketSummaryScreen extends StatefulWidget {
+  final String eventId;
   final List<String> selectedSeats;
 
   const TicketSummaryScreen({
     Key? key,
-    required this.selectedSeats,
+    required this.eventId,
+    this.selectedSeats = const [],
   }) : super(key: key);
 
   @override
